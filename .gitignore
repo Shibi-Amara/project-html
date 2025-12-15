@@ -1,0 +1,14 @@
+# Logs
+*.log
+
+# Temporary files
+temp.html
+*.tmp
+
+# Node / build folders
+node_modules/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
