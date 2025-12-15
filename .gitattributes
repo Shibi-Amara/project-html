@@ -1,0 +1,10 @@
+# Treat HTML as text and normalize line endings
+*.html text eol=lf
+
+# Normalize CSS & JS
+*.css text eol=lf
+*.js  text eol=lf
+
+# Images are binary (no diff)
+*.png binary
+*.jpg binary
